@@ -1,16 +1,48 @@
-## Hi there 👋
+#<h1 align="center">Hi 👋, I'm Jyoti Bajpai</h1>
 
-<!--
-**Jyotijv29/Jyotijv29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+🎓 MSc CS | BCA | PGDCA <br>
+👩‍🏫 11 Years Teaching Experience <br>
+💻 Aspiring Full Stack Developer
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 💻 Skilled in **HTML, CSS, JavaScript, React**
+- 🌱 Currently working towards becoming a **Full Stack Developer**
+- 💼 Built multiple projects using **React and modern web technologies**
+- 🛒 Created **E-commerce project (MERN Stack)**  
+  *(Backend implemented with guidance as part of my learning journey)*  
+- 🎯 Goal: To grow day by day and become a better developer
+
+---
+
+### 🛠️ Tech Stack
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github" />
+</p>
+
+---
+
+### 📂 Projects
+
+#### 📰 Google News Homepage
+- UI clone of Google News
+- Tech: React, CSS, JavaScript  
+
+
+#### 🛒 E-Commerce App (MERN)
+--  Product listing, cart features
+- Frontend: React  
+- Backend: Node & Express (learning phase)
+
+---
+
+### 📫 Contact Me
+- 📧 Email: jyotirose09@gmail.com
+
+---
+
+### 🌟 Fun Fact
+✨ I transitioned from teaching to tech and love building real-world projects!
